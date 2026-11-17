@@ -1,0 +1,101 @@
+<svg viewBox="0 0 1060 416" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Montserrat, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A3A48"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C08A00"/></marker></defs>
+<rect x="0" y="6" width="1060" height="58" fill="#F8F7FF" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="6" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="38.4" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Покупатель</text>
+<rect x="0" y="64" width="1060" height="58" fill="#F3FBF3" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="64" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="90.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">ИС интернет-</text>
+<text x="52.0" y="102.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">магазина</text>
+<rect x="0" y="122" width="1060" height="58" fill="#FFFFFF" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="122" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="148.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Менеджер</text>
+<text x="52.0" y="160.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">по возвратам</text>
+<rect x="0" y="180" width="1060" height="58" fill="#FFFFFF" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="180" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="206.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Приёмщик</text>
+<text x="52.0" y="218.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">склада</text>
+<rect x="0" y="238" width="1060" height="58" fill="#F7F7F9" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="238" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="264.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Старший</text>
+<text x="52.0" y="276.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">смены</text>
+<rect x="0" y="296" width="1060" height="58" fill="#F7F7F9" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="296" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="322.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Руководитель</text>
+<text x="52.0" y="334.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">отдела продаж</text>
+<rect x="0" y="354" width="1060" height="58" fill="#F7F7F9" stroke="#D9D7E8" stroke-width="1"/>
+<rect x="0" y="354" width="104" height="58" fill="#2E2A4F"/>
+<text x="52.0" y="380.65" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">Финансовый</text>
+<text x="52.0" y="392.15" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">директор</text>
+<path d="M175.99,35.0 L184.88,35.0 L184.88,93.0 L192.76999999999998,93.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M263.73,93.0 L307.25,93.0 L307.25,125.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M340.25,151.0 L385.75,151.0 L385.75,241.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M418.75,267.0 L464.25,267.0 L464.25,299.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M497.25,325.0 L503.5,325.0 L503.5,35.0 L508.75,35.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M497.25,325.0 L502.51,325.0 L502.51,93.0 L506.77,93.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M575.75,35.0 L621.25,35.0 L621.25,183.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M654.25,209.0 L699.75,209.0 L699.75,177.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M577.73,93.0 L699.75,93.0 L699.75,125.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M732.75,151.0 L778.25,151.0 L778.25,357.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M811.25,383.0 L856.75,383.0 L856.75,177.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M889.75,151.0 L935.25,151.0 L935.25,119.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M970.23,93.0 L979.12,93.0 L979.12,35.0 L987.01,35.0" fill="none" stroke="#3A3A48" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="124.50999999999999" y="17.0" width="51.480000000000004" height="36.0" rx="18.0" fill="#ECEBFF" stroke="#8F84E8" stroke-width="1.5"/>
+<text x="150.25" y="32.995999999999995" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Заявка</text>
+<text x="150.25" y="43.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">в ЛК</text>
+<circle cx="126.50999999999999" cy="17.0" r="6.4" fill="#2E2A4F"/><text x="126.50999999999999" y="19.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">1</text>
+<path d="M193.76999999999998,74.0 L193.76999999999998,112.0 A34.980000000000004,6 0 0 0 263.73,112.0 L263.73,74.0" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/><ellipse cx="228.75" cy="74.0" rx="34.980000000000004" ry="6" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="228.75" y="88.896" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Заказ из БД,</text>
+<text x="228.75" y="99.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">срок,</text>
+<text x="228.75" y="109.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">карточка</text>
+<circle cx="194.76999999999998" cy="69.0" r="6.4" fill="#2E2A4F"/><text x="194.76999999999998" y="71.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">2</text>
+<rect x="274.25" y="126.0" width="66.0" height="50.0" rx="5" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="307.25" y="143.89600000000002" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Проверяет,</text>
+<text x="307.25" y="154.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">ведёт</text>
+<text x="307.25" y="164.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">до конца</text>
+<circle cx="275.25" cy="127.0" r="6.4" fill="#2E2A4F"/><text x="275.25" y="129.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">3</text>
+<rect x="352.75" y="242.0" width="66.0" height="50.0" rx="5" fill="#F3F3F5" stroke="#9A9AA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="385.75" y="264.996" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Согласует</text>
+<text x="385.75" y="275.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">возврат</text>
+<circle cx="353.75" cy="243.0" r="6.4" fill="#2E2A4F"/><text x="353.75" y="245.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">4</text>
+<rect x="431.25" y="300.0" width="66.0" height="50.0" rx="5" fill="#F3F3F5" stroke="#9A9AA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="464.25" y="322.996" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Согласует</text>
+<text x="464.25" y="333.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">возврат</text>
+<circle cx="432.25" cy="301.0" r="6.4" fill="#2E2A4F"/><text x="432.25" y="303.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">5</text>
+<rect x="509.75" y="10.0" width="66.0" height="50.0" rx="5" fill="#F1F0FF" stroke="#A79CF0" stroke-width="1.5"/>
+<text x="542.75" y="32.995999999999995" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Отправляет</text>
+<text x="542.75" y="43.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">товар</text>
+<circle cx="510.75" cy="11.0" r="6.4" fill="#2E2A4F"/><text x="510.75" y="13.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">6</text>
+<path d="M507.77,74.0 L507.77,112.0 A34.980000000000004,6 0 0 0 577.73,112.0 L577.73,74.0" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/><ellipse cx="542.75" cy="74.0" rx="34.980000000000004" ry="6" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="542.75" y="88.896" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Расчёт</text>
+<text x="542.75" y="99.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">суммы</text>
+<text x="542.75" y="109.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">параллельно</text>
+<circle cx="508.77" cy="69.0" r="6.4" fill="#2E2A4F"/><text x="508.77" y="71.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">7</text>
+<rect x="588.25" y="184.0" width="66.0" height="50.0" rx="5" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="621.25" y="201.89600000000002" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Приёмка +</text>
+<text x="621.25" y="212.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">осмотр по</text>
+<text x="621.25" y="222.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">чек-листу</text>
+<circle cx="589.25" cy="185.0" r="6.4" fill="#2E2A4F"/><text x="589.25" y="187.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">8</text>
+<rect x="666.75" y="126.0" width="66.0" height="50.0" rx="5" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="699.75" y="148.996" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Оформляет</text>
+<text x="699.75" y="159.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">выплату</text>
+<circle cx="667.75" cy="127.0" r="6.4" fill="#2E2A4F"/><text x="667.75" y="129.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">9</text>
+<rect x="745.25" y="358.0" width="66.0" height="50.0" rx="5" fill="#F3F3F5" stroke="#9A9AA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="778.25" y="380.996" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Согласует</text>
+<text x="778.25" y="391.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">выплату</text>
+<circle cx="746.25" cy="359.0" r="6.4" fill="#2E2A4F"/><text x="746.25" y="361.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">10</text>
+<rect x="823.75" y="126.0" width="66.0" height="50.0" rx="5" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="856.75" y="143.89600000000002" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Перевод</text>
+<text x="856.75" y="154.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">платёжным</text>
+<text x="856.75" y="164.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">модулем</text>
+<circle cx="824.75" cy="127.0" r="6.4" fill="#2E2A4F"/><text x="824.75" y="129.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">11</text>
+<path d="M900.27,74.0 L900.27,112.0 A34.980000000000004,6 0 0 0 970.23,112.0 L970.23,74.0" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/><ellipse cx="935.25" cy="74.0" rx="34.980000000000004" ry="6" fill="#DDF6DD" stroke="#2EA82E" stroke-width="1.5"/>
+<text x="935.25" y="88.896" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Статус и</text>
+<text x="935.25" y="99.096" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">уведомление</text>
+<text x="935.25" y="109.296" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">авто</text>
+<circle cx="901.27" cy="69.0" r="6.4" fill="#2E2A4F"/><text x="901.27" y="71.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">12</text>
+<rect x="988.01" y="17.0" width="51.480000000000004" height="36.0" rx="18.0" fill="#ECEBFF" stroke="#8F84E8" stroke-width="1.5"/>
+<text x="1013.75" y="32.995999999999995" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">Деньги</text>
+<text x="1013.75" y="43.196" text-anchor="middle" font-size="8.6" font-weight="600" fill="#22212E">получены</text>
+<circle cx="990.01" cy="17.0" r="6.4" fill="#2E2A4F"/><text x="990.01" y="19.6" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff">13</text>
+</svg>
