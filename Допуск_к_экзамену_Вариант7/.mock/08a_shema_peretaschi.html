@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:#fff;font-family:'Segoe UI','Liberation Sans','DejaVu Sans',Arial,sans-serif;font-size:13px;color:#222}
+#shot{display:inline-block;position:relative}
+.win{border:1px solid #8a8a8a;background:#fff;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.title{background:#a4373a;color:#fff;height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;position:relative}
+.title .ctl{position:absolute;right:8px;top:6px;letter-spacing:14px;font-size:13px}
+.title .ctx{position:absolute;left:0;top:0;height:30px;background:#7d2a2c;padding:7px 12px;font-size:12px}
+.tabs{background:#a4373a;color:#fff;display:flex;gap:2px;padding:0 6px;height:28px;align-items:flex-end}
+.tab{padding:5px 12px 6px;font-size:13px;position:relative}
+.tab.on{background:#f3f3f3;color:#a4373a}
+.tab.file{background:#8a2c2f}
+.ribbon{background:#f3f3f3;height:100px;display:flex;border-bottom:1px solid #cfcfcf;padding:4px 2px 0}
+.grp{display:flex;flex-direction:column;border-right:1px solid #d6d6d6;padding:0 5px}
+.grp .btns{display:flex;gap:3px;flex:1;align-items:flex-start}
+.grp .gname{text-align:center;color:#666;font-size:11px;padding:2px 0 3px}
+.bb{width:66px;text-align:center;font-size:11.5px;line-height:1.15;padding:2px;position:relative;border-radius:2px}
+.bb .ic{width:34px;height:34px;margin:2px auto 3px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:18px;color:#fff}
+.sm{display:flex;flex-direction:column;gap:3px;font-size:11.5px;padding-top:2px}
+.sm div{position:relative;padding:1px 4px;white-space:nowrap}
+.sm i{display:inline-block;width:14px;height:14px;vertical-align:-3px;margin-right:4px;border-radius:2px;background:#9db7d5}
+.hl{outline:3px solid #e8000b;outline-offset:1px;z-index:5}
+.b{position:absolute;top:calc(50% - 13px);left:-31px;width:26px;height:26px;border-radius:50%;background:#e8000b;color:#fff;font-weight:bold;font-size:15px;display:flex;align-items:center;justify-content:center;z-index:20;box-shadow:0 1px 3px rgba(0,0,0,.4);font-family:'DejaVu Sans',Arial}
+.body{display:flex;min-height:200px}
+.nav{width:200px;border-right:1px solid #cfcfcf;background:#fff;font-size:12.5px}
+.nav .hd{background:#e9e9e9;padding:5px 8px;border-bottom:1px solid #d0d0d0;font-weight:600}
+.nav .gr{padding:5px 8px;color:#a4373a;font-weight:600;border-bottom:1px solid #eee}
+.nav .it{padding:3px 8px 3px 24px;position:relative}
+.nav .it i{display:inline-block;width:14px;height:12px;margin-right:5px;vertical-align:-1px;border:1px solid #7a9cc6;background:repeating-linear-gradient(#fff 0 3px,#7a9cc6 3px 4px)}
+.work{flex:1;background:#fff;position:relative}
+.doctabs{display:flex;background:#f0f0f0;border-bottom:1px solid #ccc}
+.doctab{padding:4px 12px;background:#fff;border:1px solid #ccc;border-bottom:none;margin:3px 0 0 4px;font-size:12.5px}
+table.g{border-collapse:collapse;font-size:12.5px}
+table.g td,table.g th{border:1px solid #c8c8c8;padding:3px 7px;height:24px;text-align:left;white-space:nowrap;position:relative}
+table.g th{background:#f2f2f2;font-weight:normal}
+.sel{background:#dce6f4}
+.rs{width:22px;background:#f2f2f2;text-align:center;padding:0!important;color:#555}
+.dd{position:absolute;right:0;top:0;bottom:0;width:18px;background:#e6e6e6;border-left:1px solid #bbb;display:flex;align-items:center;justify-content:center;font-size:9px}
+.list{position:absolute;background:#fff;border:1px solid #888;box-shadow:2px 2px 6px rgba(0,0,0,.25);z-index:10;font-size:12.5px}
+.list div{padding:2px 10px;white-space:nowrap}
+.list .on{background:#cde3f7}
+.dlg{position:absolute;background:#f0f0f0;border:1px solid #707070;box-shadow:3px 3px 12px rgba(0,0,0,.35);z-index:15;font-size:12.5px}
+.dlg .dt{background:#fff;padding:6px 10px;border-bottom:1px solid #ddd;display:flex;justify-content:space-between}
+.dlg .dc{padding:12px 14px 12px 40px}
+.b.c{top:-13px;left:-13px}
+.b.r{left:auto;right:-31px}
+.btn{display:inline-block;border:1px solid #adadad;background:#e1e1e1;padding:3px 16px;min-width:76px;text-align:center;position:relative;margin-left:6px}
+.btn.def{border:2px solid #0078d7}
+.inp{border:1px solid #7a7a7a;background:#fff;padding:3px 6px;position:relative;display:inline-block}
+.lb{border:1px solid #7a7a7a;background:#fff;padding:2px 0;overflow:hidden}
+.lb div{padding:1px 6px;white-space:nowrap}
+.cb{display:inline-block;width:13px;height:13px;border:1px solid #333;background:#fff;vertical-align:-2px;margin-right:6px;text-align:center;font-size:11px;line-height:11px}
+.rb{display:inline-block;width:13px;height:13px;border:1px solid #333;border-radius:50%;background:#fff;vertical-align:-2px;margin-right:6px;position:relative}
+.rb.on:after{content:'';position:absolute;left:3px;top:3px;width:5px;height:5px;border-radius:50%;background:#222}
+.tb{position:absolute;background:#fff;border:1px solid #7a9cc6;box-shadow:1px 1px 3px rgba(0,0,0,.2);font-size:12px;z-index:3}
+.tb .th{background:#dfe8f3;padding:3px 8px;font-weight:600;border-bottom:1px solid #7a9cc6}
+.tb div{padding:1px 8px;white-space:nowrap;position:relative}
+.note{position:absolute;background:#fff7c2;border:1px solid #e0c200;padding:4px 8px;font-size:12.5px;z-index:25;font-weight:600;color:#7a5a00}
+</style><div id="shot"><div class="win" style="width:1040px"><div class="title"><div class="ctx">Работа со связями</div>Компьютерный_магазин : база данных — Access<span class="ctl">–▫✕</span></div><div class="tabs"><div class="tab file">Файл</div><div class="tab">Главная</div><div class="tab">Создание</div><div class="tab">Внешние данные</div><div class="tab">Работа с базами данных</div><div class="tab">Справка</div><div class="tab on">Конструктор связей</div></div><div class="ribbon"><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#888">✎</div>Изменить связи</div><div class="bb"><div class="ic" style="background:#888">✕</div>Очистить макет</div><div class="bb"><div class="ic" style="background:#888">▤</div>Отчет по схеме данных</div></div><div class="gname">Сервис</div></div><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#5b84b1">+</div>Добавить таблицу</div><div class="bb"><div class="ic" style="background:#888">⇄</div>Прямые связи</div><div class="bb"><div class="ic" style="background:#888">⇄</div>Все связи</div><div class="bb"><div class="ic" style="background:#c33">✕</div>Закрыть</div></div><div class="gname">Связи</div></div></div><div class="body"><div class="work"><div class="doctabs"><div class="doctab">Схема данных</div></div><div style="position:relative;width:1000px;height:400px;background:#fff"><div class="tb" style="left:30px;top:40px;width:170px"><div class="th">Категории</div><div class=""><span style="font-size:10px">🔑 </span>Код_категории</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Название</div></div><div class="tb" style="left:30px;top:250px;width:170px"><div class="th">Производители</div><div class=""><span style="font-size:10px">🔑 </span>Код_производителя</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Название</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Страна</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Номер_договора</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Дата_договора</div></div><div class="tb" style="left:280px;top:130px;width:170px"><div class="th">Комплектующие</div><div class=""><span style="font-size:10px">🔑 </span>Код_комплектующего</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Модель</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Код_категории</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Код_производителя</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Цена</div></div><div class="tb" style="left:540px;top:130px;width:170px"><div class="th">Состав_заказа</div><div class=""><span style="font-size:10px">🔑 </span>Код_строки</div><div class="hl"><span class="b c">2</span><span style="visibility:hidden;font-size:10px">🔑 </span>Код_заказа</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Код_категории</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Код_комплектующего</div></div><div class="tb" style="left:800px;top:40px;width:170px"><div class="th">Заказы</div><div class="hl"><span class="b ">1</span><span style="font-size:10px">🔑 </span>Код_заказа</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Дата_заказа</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Код_клиента</div></div><div class="tb" style="left:800px;top:250px;width:170px"><div class="th">Клиенты</div><div class=""><span style="font-size:10px">🔑 </span>Код_клиента</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Фамилия</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Имя</div><div class=""><span style="visibility:hidden;font-size:10px">🔑 </span>Телефон</div></div><svg style="position:absolute;left:0;top:0;z-index:4" width="1000" height="400"><path d="M200,73 H240.0 V199 H280" fill="none" stroke="#333" stroke-width="2" /><text x="206" y="69" font-size="13" font-weight="bold" fill="#333">1</text><text x="262" y="195" font-size="15" font-weight="bold" fill="#333">∞</text><path d="M200,283 H240.0 V217 H280" fill="none" stroke="#333" stroke-width="2" /><text x="206" y="279" font-size="13" font-weight="bold" fill="#333">1</text><text x="262" y="213" font-size="15" font-weight="bold" fill="#333">∞</text><path d="M450,163 H495.0 V217 H540" fill="none" stroke="#333" stroke-width="2" /><text x="456" y="159" font-size="13" font-weight="bold" fill="#333">1</text><text x="522" y="213" font-size="15" font-weight="bold" fill="#333">∞</text><path d="M970,283 H996 V109 H970" fill="none" stroke="#333" stroke-width="2" /><text x="976" y="279" font-size="13" font-weight="bold" fill="#333">1</text><text x="976" y="105" font-size="15" font-weight="bold" fill="#333">∞</text><path d="M200,73 H230 V18 H520 V199 H540" fill="none" stroke="#333" stroke-width="2"/><text x="524" y="195" font-size="15" font-weight="bold">∞</text><defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8000b"/></marker></defs><path d="M820,73 C740,73 790,181 714,181" fill="none" stroke="#e8000b" stroke-width="3" stroke-dasharray="8,5" marker-end="url(#ar)"/></svg><div class="note" style="left:745px;top:118px">зажми и перетащи</div></div></div></div></div></div>

@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:#fff;font-family:'Segoe UI','Liberation Sans','DejaVu Sans',Arial,sans-serif;font-size:13px;color:#222}
+#shot{display:inline-block;position:relative}
+.win{border:1px solid #8a8a8a;background:#fff;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.title{background:#a4373a;color:#fff;height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;position:relative}
+.title .ctl{position:absolute;right:8px;top:6px;letter-spacing:14px;font-size:13px}
+.title .ctx{position:absolute;left:0;top:0;height:30px;background:#7d2a2c;padding:7px 12px;font-size:12px}
+.tabs{background:#a4373a;color:#fff;display:flex;gap:2px;padding:0 6px;height:28px;align-items:flex-end}
+.tab{padding:5px 12px 6px;font-size:13px;position:relative}
+.tab.on{background:#f3f3f3;color:#a4373a}
+.tab.file{background:#8a2c2f}
+.ribbon{background:#f3f3f3;height:100px;display:flex;border-bottom:1px solid #cfcfcf;padding:4px 2px 0}
+.grp{display:flex;flex-direction:column;border-right:1px solid #d6d6d6;padding:0 5px}
+.grp .btns{display:flex;gap:3px;flex:1;align-items:flex-start}
+.grp .gname{text-align:center;color:#666;font-size:11px;padding:2px 0 3px}
+.bb{width:66px;text-align:center;font-size:11.5px;line-height:1.15;padding:2px;position:relative;border-radius:2px}
+.bb .ic{width:34px;height:34px;margin:2px auto 3px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:18px;color:#fff}
+.sm{display:flex;flex-direction:column;gap:3px;font-size:11.5px;padding-top:2px}
+.sm div{position:relative;padding:1px 4px;white-space:nowrap}
+.sm i{display:inline-block;width:14px;height:14px;vertical-align:-3px;margin-right:4px;border-radius:2px;background:#9db7d5}
+.hl{outline:3px solid #e8000b;outline-offset:1px;z-index:5}
+.b{position:absolute;top:calc(50% - 13px);left:-31px;width:26px;height:26px;border-radius:50%;background:#e8000b;color:#fff;font-weight:bold;font-size:15px;display:flex;align-items:center;justify-content:center;z-index:20;box-shadow:0 1px 3px rgba(0,0,0,.4);font-family:'DejaVu Sans',Arial}
+.body{display:flex;min-height:200px}
+.nav{width:200px;border-right:1px solid #cfcfcf;background:#fff;font-size:12.5px}
+.nav .hd{background:#e9e9e9;padding:5px 8px;border-bottom:1px solid #d0d0d0;font-weight:600}
+.nav .gr{padding:5px 8px;color:#a4373a;font-weight:600;border-bottom:1px solid #eee}
+.nav .it{padding:3px 8px 3px 24px;position:relative}
+.nav .it i{display:inline-block;width:14px;height:12px;margin-right:5px;vertical-align:-1px;border:1px solid #7a9cc6;background:repeating-linear-gradient(#fff 0 3px,#7a9cc6 3px 4px)}
+.work{flex:1;background:#fff;position:relative}
+.doctabs{display:flex;background:#f0f0f0;border-bottom:1px solid #ccc}
+.doctab{padding:4px 12px;background:#fff;border:1px solid #ccc;border-bottom:none;margin:3px 0 0 4px;font-size:12.5px}
+table.g{border-collapse:collapse;font-size:12.5px}
+table.g td,table.g th{border:1px solid #c8c8c8;padding:3px 7px;height:24px;text-align:left;white-space:nowrap;position:relative}
+table.g th{background:#f2f2f2;font-weight:normal}
+.sel{background:#dce6f4}
+.rs{width:22px;background:#f2f2f2;text-align:center;padding:0!important;color:#555}
+.dd{position:absolute;right:0;top:0;bottom:0;width:18px;background:#e6e6e6;border-left:1px solid #bbb;display:flex;align-items:center;justify-content:center;font-size:9px}
+.list{position:absolute;background:#fff;border:1px solid #888;box-shadow:2px 2px 6px rgba(0,0,0,.25);z-index:10;font-size:12.5px}
+.list div{padding:2px 10px;white-space:nowrap}
+.list .on{background:#cde3f7}
+.dlg{position:absolute;background:#f0f0f0;border:1px solid #707070;box-shadow:3px 3px 12px rgba(0,0,0,.35);z-index:15;font-size:12.5px}
+.dlg .dt{background:#fff;padding:6px 10px;border-bottom:1px solid #ddd;display:flex;justify-content:space-between}
+.dlg .dc{padding:12px 14px 12px 40px}
+.b.c{top:-13px;left:-13px}
+.b.r{left:auto;right:-31px}
+.btn{display:inline-block;border:1px solid #adadad;background:#e1e1e1;padding:3px 16px;min-width:76px;text-align:center;position:relative;margin-left:6px}
+.btn.def{border:2px solid #0078d7}
+.inp{border:1px solid #7a7a7a;background:#fff;padding:3px 6px;position:relative;display:inline-block}
+.lb{border:1px solid #7a7a7a;background:#fff;padding:2px 0;overflow:hidden}
+.lb div{padding:1px 6px;white-space:nowrap}
+.cb{display:inline-block;width:13px;height:13px;border:1px solid #333;background:#fff;vertical-align:-2px;margin-right:6px;text-align:center;font-size:11px;line-height:11px}
+.rb{display:inline-block;width:13px;height:13px;border:1px solid #333;border-radius:50%;background:#fff;vertical-align:-2px;margin-right:6px;position:relative}
+.rb.on:after{content:'';position:absolute;left:3px;top:3px;width:5px;height:5px;border-radius:50%;background:#222}
+.tb{position:absolute;background:#fff;border:1px solid #7a9cc6;box-shadow:1px 1px 3px rgba(0,0,0,.2);font-size:12px;z-index:3}
+.tb .th{background:#dfe8f3;padding:3px 8px;font-weight:600;border-bottom:1px solid #7a9cc6}
+.tb div{padding:1px 8px;white-space:nowrap;position:relative}
+.note{position:absolute;background:#fff7c2;border:1px solid #e0c200;padding:4px 8px;font-size:12.5px;z-index:25;font-weight:600;color:#7a5a00}
+</style><div id="shot"><div class="win" style="width:1180px"><div class="title"><div class="ctx">Работа с таблицами</div>Компьютерный_магазин : база данных — Access<span class="ctl">–▫✕</span></div><div class="tabs"><div class="tab file">Файл</div><div class="tab">Главная</div><div class="tab">Создание</div><div class="tab">Внешние данные</div><div class="tab">Работа с базами данных</div><div class="tab">Справка</div><div class="tab on">Конструктор</div></div><div class="ribbon"><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#5b84b1">▦</div>Режим</div></div><div class="gname">Режимы</div></div><div class="grp"><div class="btns"><div class="bb hl"><span class="b c">5</span><div class="ic" style="background:#f3d36b">🔑</div>Ключевое поле</div><div class="bb"><div class="ic" style="background:#888">⚙</div>Построитель</div><div class="bb"><div class="ic" style="background:#888">✓</div>Проверить правила</div><div class="sm"><div class=""><i></i>Вставить строки</div><div class=""><i></i>Удалить строки</div><div class=""><i></i>Изменить подстановки</div></div></div><div class="gname">Сервис</div></div><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#888">☰</div>Страница свойств</div><div class="bb"><div class="ic" style="background:#d97a00">⚡</div>Индексы</div></div><div class="gname">Показать или скрыть</div></div><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#888">▶</div>Создать макросы данных</div></div><div class="gname">События полей, записей и таблиц</div></div><div class="grp"><div class="btns"><div class="bb"><div class="ic" style="background:#888">⇄</div>Зависимости объектов</div></div><div class="gname">Связи</div></div></div><div class="body"><div class="nav"><div class="hd">Все объекты Access ‹‹</div><div class="gr">Таблицы ˄</div></div><div class="work"><div class="doctabs"><div class="doctab">Таблица1</div></div><table class="g" style="width:880px;margin:8px"><tr><th class="rs"></th><th style="width:240px">Имя поля</th><th style="width:200px">Тип данных</th><th>Описание (необязательно)</th></tr><tr><td class="rs hl"><span class="b ">4</span><span style="font-size:11px">🔑</span></td><td>Код_категории</td><td>Счётчик</td><td></td></tr><tr><td class="rs">▸</td><td class="hl"><span class="b ">1</span>Название</td><td class="sel" style="position:relative">Короткий текст<span class="dd hl"><span class="b ">2</span>▼</span><div class="list" style="left:0;top:24px;width:190px"><div class="on">Короткий текст</div><div class="">Длинный текст</div><div class="">Числовой</div><div class="">Дата и время</div><div class="">Денежный</div><div class="">Счётчик</div><div class="">Логический</div><div class="">Объект OLE</div><div class="">Гиперссылка</div><div class="">Вложение</div><div class="">Вычисляемый</div><div class="">Мастер подстановок...</div></div></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr><tr><td class="rs"></td><td></td><td></td><td></td></tr></table><div style="border-top:1px solid #bbb;background:#f7f7f7;padding:6px 8px 10px"><div style="font-weight:600;margin-bottom:4px">Свойства поля</div><div style="display:flex;gap:2px;margin-bottom:-1px"><div style="border:1px solid #bbb;border-bottom-color:#fff;background:#fff;padding:2px 12px">Общие</div><div style="border:1px solid #ccc;padding:2px 12px;color:#666">Подстановка</div></div><table class="g" style="width:620px;background:#fff"><tr><td style="width:220px">Размер поля</td><td class="hl"><span class="b ">3</span>50</td></tr><tr><td style="width:220px">Формат поля</td><td class=""></td></tr><tr><td style="width:220px">Маска ввода</td><td class=""></td></tr><tr><td style="width:220px">Подпись</td><td class=""></td></tr><tr><td style="width:220px">Значение по умолчанию</td><td class=""></td></tr><tr><td style="width:220px">Правило проверки</td><td class=""></td></tr><tr><td style="width:220px">Текст проверки</td><td class=""></td></tr><tr><td style="width:220px">Обязательное поле</td><td class="">Да</td></tr><tr><td style="width:220px">Индексированное поле</td><td class="">Да (Совпадения не допускаются)</td></tr></table></div></div></div></div></div>
